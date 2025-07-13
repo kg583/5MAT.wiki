@@ -1,0 +1,1 @@
+- [ ] Compatibility/sanity check inserted at front of 7MAT programs (specifically for BRINC, which CLISP apparently holds a minority opinion of)
