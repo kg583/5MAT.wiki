@@ -1,3 +1,3 @@
 - [ ] Compatibility/sanity check inserted at front of 7MAT programs (specifically for BRINC, which CLISP apparently holds a minority opinion of)
-- [ ] All hell setup done in one place (first char of path determines hell setup)
+- [x] All hell setup done in one place (first char of path determines hell setup)
    - `JUST $R, $R, $R, \x07`
